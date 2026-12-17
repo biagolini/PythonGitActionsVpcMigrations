@@ -1,10 +1,4 @@
-"""create customers and orders
-
-Revision ID: 0001
-Revises: 
-Create Date: 2026-12-17 05:40:43.753257
-
-"""
+"""create customers and orders"""
 from typing import Sequence, Union
 
 from alembic import op
