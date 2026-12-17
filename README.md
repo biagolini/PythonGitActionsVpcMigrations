@@ -6,6 +6,8 @@
 
 **Medium:** [https://medium.com/@biagolini](https://medium.com/@biagolini)
 
+**Companion article:** [https://medium.com/@biagolini/122cd79da77a](https://medium.com/@biagolini/122cd79da77a)
+
 > **Didactic notice:** This project was developed as a practical example to accompany a blog post. It illustrates concepts clearly, not necessarily in the most production-ready way. It is released under the [MIT License](./LICENSE), with no warranties.
 
 ## Overview
